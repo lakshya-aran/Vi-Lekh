@@ -10,7 +10,7 @@ Each task below is one pull request into `rebuild/modular`, with at most 10 comm
 
 ## 2. Phase 1: checks and tooling
 
-- [ ] 2.1 Add `.nvmrc`, `.env.example` and `.gitignore` entries for `.env` and `src/generated/`. Done when `nvm use` picks the pinned version and `git check-ignore .env` matches.
+- [x] 2.1 Add `.nvmrc`, `.env.example` and `.gitignore` entries for `.env` and `src/generated/`. Done when `nvm use` picks the pinned version and `git check-ignore .env` matches.
 - [ ] 2.2 Add `shared/config/env.ts`, which reads every setting once, and its tests (normal, missing, empty, hostile values). Then switch the Supabase, Firebase and super-admin readers to it, removing the hard-coded fallbacks. Done when the tests pass and the app stops with "Missing setting …" without `.env`.
 - [ ] 2.3 Add vitest, jsdom and coverage, plus the `test` and `check` scripts (types, lint, tests, 80% line gate over `src/shared` and `src/modules` `.ts` files). Done when `npm run check` exits 0.
 - [ ] 2.4 Add `scripts/check-commits.ts` with tests: one file per commit (a rename is one file; `package.json` may pair with its lockfile), the message format, no merge or WIP commits, at most 10 commits. Done when the tests cover each rule failing and passing.
