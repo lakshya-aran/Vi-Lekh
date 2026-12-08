@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "check:browser": "node scripts/browser-checks/run-browser-checks.mjs"
+    "check:browser": "node --env-file-if-exists=.env.local scripts/browser-checks/run-browser-checks.mjs"
   },
   "dependencies": {
     "@blocknote/core": "^0.57.0",
