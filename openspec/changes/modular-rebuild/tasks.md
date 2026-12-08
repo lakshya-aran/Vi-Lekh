@@ -4,8 +4,9 @@ Each task below is one pull request into `rebuild/modular`, with at most 10 comm
 
 ## 1. Base branch
 
-- [ ] 1.1 Push `rebuild/modular` (from Jatin's main 5d2be28) and commit this OpenSpec change, one artifact per commit. Done when the branch is on the fork and `openspec validate modular-rebuild` passes.
-- [ ] 1.2 Record today's behaviour as browser checks on 5d2be28 under `scripts/browser-checks/`: home page, course notes, reader (HTML and PDF), annotations, PDF export, editor and studio. Done when each check prints PASS against `npm run dev` on the base branch.
+- [x] 1.1 Push `rebuild/modular` (from Jatin's main 5d2be28) and commit this OpenSpec change, one artifact per commit. Done when the branch is on the fork and `openspec validate modular-rebuild` passes.
+- [x] 1.2 Record today's behaviour as browser checks on 5d2be28 under `scripts/browser-checks/`: home page, course notes, reader (HTML and PDF), annotations, PDF export, and what editor and studio show a signed-out visitor. Done when each check prints PASS against `npm run dev` on the base branch.
+- [ ] 1.3 Add signed-in browser checks for the editor and studio, using a test login the maintainer sets up (a Firebase test user, not a real account). Done when they print PASS with the test login and are skipped, with a message, without it.
 
 ## 2. Phase 1: checks and tooling
 
